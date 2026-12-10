@@ -1,5 +1,5 @@
 # CodeForces
-My code forces solutions
+My CodeForces solutions.
 
 # Number of Tasks
 - 2024: 
