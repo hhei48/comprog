@@ -49,15 +49,7 @@ void no(){cout<<"NO\n";}
 //ADD OIL AC!!!
 
 void hhei48(){
-	int x, k;
-	cin>>x>>k;
-	int a=(k/2)+(k%2);
-	int b=(k/2);
-	int mn=1*a+2*b;
-	int mx=3*a+2*b;
-	// cout<<mn<<" "<<mx<<"\n";
-	if(x>=mn&&x<=mx) yes();
-	else no();
+
 	return;
 }
 
