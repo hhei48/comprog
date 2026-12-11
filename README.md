@@ -1,6 +1,7 @@
 # 🧠 COMPROG
 Hadrian's *comp*etitive *prog*ramming templates, solutions, resources, and folders. All in one place.
 
+![](assets/demo.png)
 
 ## Repository Content
 [RESOURCE.md](RESOURCE.md) is a curated resource list that has links to competitive programming tutorials, math resources, C++ things, online judges, and tools.
@@ -19,9 +20,6 @@ Links to my profiles on competitive programming platforms.
 |[udontur](https://codeforces.com/profile/udontur)|CodeForces
 |[hhei48](https://leetcode.com/u/hhei48/)|LeetCode|
 |wy_hadri`???`|HKOI's OJ
-
-## My Setup
-![](assets/demo.png)
 
 ## TODOs
 - [ ] `[~175]` Import 2024 CodeForces submissions to [/2024](/2024). 
